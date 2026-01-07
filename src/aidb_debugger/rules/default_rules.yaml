@@ -1,0 +1,4 @@
+# Default rule config for local dry-run
+enabled_detectors:
+  - destructive_sql
+  - permission_denied
